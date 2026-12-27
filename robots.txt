@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scanfooditem.vercel.app/sitemap.xml
